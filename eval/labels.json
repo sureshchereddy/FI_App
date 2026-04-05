@@ -1,0 +1,13 @@
+[
+  {
+    "filename": "example_001.jpg",
+    "expected": {
+      "garment_type": "dress",
+      "style": "bohemian",
+      "material": "cotton",
+      "pattern": "floral",
+      "occasion": "casual",
+      "continent": "Asia"
+    }
+  }
+]

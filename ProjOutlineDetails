@@ -1,0 +1,17 @@
+fashion-inspiration-app/
+├── app/
+│   ├── backend/          ← FastAPI + SQLite + GPT-4o Vision
+│   │   ├── main.py
+│   │   ├── models.py / schemas.py / database.py
+│   │   ├── routers/      ← images, annotations, filters, search
+│   │   ├── services/     ← ai_classifier.py (lazy OpenAI init)
+│   │   └── requirements.txt
+│   └── frontend/         ← React + Vite
+│       └── src/
+│           ├── App.jsx   ← Library + Upload tabs, search
+│           ├── api.js
+│           └── components/  ← UploadPanel, FilterBar, ImageCard
+├── eval/                 ← evaluate.py + labels.json
+├── tests/                ← 16 tests (unit, integration, e2e)
+├── README.md
+└── .gitignore

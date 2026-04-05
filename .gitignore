@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
+*.db
+
+# Uploads
+app/backend/uploads/
+
+# Node
+app/frontend/node_modules/
+app/frontend/dist/
+
+# macOS
+.DS_Store
