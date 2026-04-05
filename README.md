@@ -120,3 +120,4 @@ The script reports per-attribute accuracy for: `garment_type`, `style`, `materia
 - **No auth** — The app has no authentication. For a production deployment, add OAuth or API-key-based auth.
 - **Batch upload** — Currently supports one image at a time; background task queue (e.g., Celery or FastAPI BackgroundTasks) would improve throughput for bulk ingestion.
 # FI_App
+# FI_App
