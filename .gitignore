@@ -8,6 +8,10 @@ __pycache__/
 
 # Uploads
 app/backend/uploads/
+uploads/
+
+# Database
+*.db
 
 # Node
 app/frontend/node_modules/
