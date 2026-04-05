@@ -119,3 +119,4 @@ The script reports per-attribute accuracy for: `garment_type`, `style`, `materia
 - **Color search** — Color palette is stored as a JSON array; substring matching works for search but faceted color filtering would benefit from a proper color normalization step.
 - **No auth** — The app has no authentication. For a production deployment, add OAuth or API-key-based auth.
 - **Batch upload** — Currently supports one image at a time; background task queue (e.g., Celery or FastAPI BackgroundTasks) would improve throughput for bulk ingestion.
+# FI_App
